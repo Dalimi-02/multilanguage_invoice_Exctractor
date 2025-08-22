@@ -1,0 +1,13 @@
+prefix=/Users/dalimisonowal/invoiceExtractor/venv
+exec_prefix=/Users/dalimisonowal/invoiceExtractor/venv
+libdir=/Users/dalimisonowal/invoiceExtractor/venv/lib
+sharedlibdir=/Users/dalimisonowal/invoiceExtractor/venv/lib
+includedir=/Users/dalimisonowal/invoiceExtractor/venv/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
