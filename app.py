@@ -45,7 +45,7 @@ def input_image_setup(uploaded_file):
 
 ##initialize our streamlit app
 
-st.set_page_config(page_title="Gemini Image Demo")
+st.set_page_config(page_title="MultiLanguage invoice Extractor")
 
 st.header("Gemini Application")
 input=st.text_input("Input Prompt: ",key="input")
